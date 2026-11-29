@@ -134,7 +134,7 @@ export const FAQ_ITEMS = [
   {
     question: "How many teams can participate in YJI?",
     answer:
-      "Due to logistical constraints, we accept 60 Division C teams and 40 Division B teams. Spots are allotted on a first-come, first-served basis if registration exceeds capacity.",
+      "Due to logistical constraints, we accept 66 Division C teams and 40 Division B teams. Spots are allotted on a first-come, first-served basis if registration exceeds capacity.",
   },
   {
     question: "How many teams per school are allowed?",
@@ -144,7 +144,7 @@ export const FAQ_ITEMS = [
   {
     question: "What is the registration fee?",
     answer:
-      "Regular registration (August 9 – December 13): $190/team. Late registration (December 14 – January 10): $210/team. From August 9–22, only Georgia schools can register; schools outside Georgia may begin registering on August 23. Checks must be payable to Georgia Tech with 'Science Olympiad @ Georgia Tech' in the memo line.",
+      "Regular registration (August 9 – December 13): $190/team. Late registration (December 14 – January 10): $210/team. From August 9–22, only Georgia schools can register; schools outside Georgia may begin registering on August 23.",
   },
   {
     question: "How can GT students get involved?",
@@ -153,7 +153,7 @@ export const FAQ_ITEMS = [
   },
   {
     question: "I need an invoice for payment — who do I contact?",
-    answer: "Email scioly.gatech@gmail.com if you need an invoice for payment.",
+    answer: "Email finance@sciolygatech.org if you need an invoice for payment.",
   },
   {
     question: "Where can I learn more about Science Olympiad nationally?",
